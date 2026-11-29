@@ -26,8 +26,8 @@ Baseline mengikuti konfigurasi jurnal acuan (Pangaribuan et al., 2026) tanpa var
 - **Berkas:** `PIHPS Kota Makassar 2018-2026 4 komoditas.xlsx`
 - **Sheet:** `PIHPS Makassar`
 - **Kolom wajib:** `Tanggal`, `Beras`, `Daging Ayam`, `Telur Ayam`, `Bawang Merah`
-- **Jenis pasar:** [LENGKAPI]
-- **Tanggal akses:** [LENGKAPI]
+- **Jenis pasar:** Tradisional
+- **Tanggal akses:** 8 November 2026
 
 ## Struktur Repositori
 
@@ -153,4 +153,6 @@ Pada Telur Ayam H+7, rata-rata galat eksperimen utama lebih rendah, tetapi media
 
 | Nama | NIM |
 |---|---|
-| [LENGKAPI] | [LENGKAPI] |
+| Nur Ilhamsyah. B | 240210501030 |
+| Muhammad Riyadhy Al-Haadiy | 240210500032 |
+| Andi Nurul Rezki Sulaiman | 240210502010 |
