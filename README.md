@@ -1,4 +1,4 @@
-# Prediksi Harga Pangan Kota Makassar Menggunakan Random Forest
+# Prediksi Harga Harian Komoditas Pangan Strategis di Kota Makassar dengan Model Random Forest Regressor
 
 Proyek UAS Data Mining, Teknik Komputer UNM, Kelompok 11.
 
