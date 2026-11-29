@@ -58,7 +58,7 @@ Baseline mengikuti konfigurasi jurnal acuan (Pangaribuan et al., 2026) tanpa var
 - **Pembagian data:** 80% latih dan 20% uji, berurutan menurut waktu.
 - **Parameter baseline:** `n_estimators=200`, `max_features='sqrt'`, `min_samples_leaf=5`, `random_state=42`.
 - **Penyetelan:** 18 kombinasi dari `min_samples_leaf` (5, 15, 30), `max_features` (`sqrt`, 0.3, 0.5), dan `log_target` (ya, tidak).
-- **Validasi internal:** 85% bagian awal data latih dipakai untuk melatih dan sisa 15% di bagian akhir untuk validasi, dengan jeda sebesar horizon yang diambil dari bagian validasi. Parameter dipilih berdasarkan MAPE validasi terendah, lalu model dilatih ulang pada seluruh data latih. Data uji tidak dipakai untuk memilih parameter.
+- **Validasi internal:** 85% bagian awal data latih dipakai untuk melatih dan sisa 15% di bagian akhir untuk validasi, dengan jeda sebesar horizon yang diambil dari bagian validasi. Parameter dipilih berdasarkan MAPE validasi terendah, lalu model dilatih ulang pada seluruh data latih. Data uji tidak dipakai untuk memilih parameter. 
 
 ## Cara Menjalankan
 
